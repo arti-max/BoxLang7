@@ -1,0 +1,7 @@
+$ifndef OS_BXH
+$define OS_BXH
+
+box puts[char* str];
+box putc[char c];
+
+$endif

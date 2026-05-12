@@ -1,0 +1,18 @@
+# Variable Declaration
+num16 a : 10;
+char[80] buffer;
+char[2] arr : (1, 2);
+
+# Function
+box add[num16 x, num16 y] (
+    if [x > y] (
+        ret x;
+    )
+    while [x < 100] (
+        x : x + 1;
+    )
+    ret y;
+)
+
+# Inline Assembly
+asm["mov ax, %1", a];

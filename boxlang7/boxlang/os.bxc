@@ -1,0 +1,14 @@
+$incl boxlang.os
+
+box puts[char* str] (
+    while [*str > 0] (
+        open putc[*str];
+    )
+)
+
+box putc[char c] (
+    asm["mov al, %b", c]; # %b - byte ; %w - word
+    asm["mov ah, 0x0E"];
+    asm["mov bx, 0x0F"];
+    asm["int 0x10"];
+)

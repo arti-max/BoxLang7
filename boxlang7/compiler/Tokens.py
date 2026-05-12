@@ -1,0 +1,40 @@
+# A.K.A $define:
+TOKEN_EMPTY =        0
+TOKEN_BOX =          1  # "box"
+TOKEN_OPEN =         2  # "open"
+TOKEN_NUM16 =        3  # "num16"
+TOKEN_CHAR =         4  # "char"
+TOKEN_NUM16PTR =     5  # "num16*"
+TOKEN_CHARPTR =      6  # "char*"
+TOKEN_ASM =          7  # "asm"
+TOKEN_MINUS =        8  #"-"
+TOKEN_PLUS =         9  # "+"
+TOKEN_EQ =           10 # "="
+TOKEN_DEQ =          11 # "=="
+TOKEN_COLON =        12 # ":"
+TOKEN_SEMICOLON =    13 # ";"
+TOKEN_POINT =        14 # "."
+TOKEN_SLASH =        15 # "/"
+TOKEN_STAR =         16 # "*"
+TOKEN_BSLASH =       17 # "\\"
+TOKEN_RET =          18 # "ret"
+TOKEN_LIT =          19 # "lit"
+TOKEN_STR =          20 # "str"
+TOKEN_NUM =          21 # "number"
+TOKEN_IDENT =        22 # "ident"
+TOKEN_EOF =          23 # "__EOF"
+TOKEN_AMP =          24 # "&"
+TOKEN_LPAREN =       25 # "("
+TOKEN_RPAREN =       26 # ")"
+TOKEN_LBRACKET =     27 # "["
+TOKEN_RBRACKET =     28 # "]"
+TOKEN_SCOPE =        29 # "::"
+TOKEN_LT =           30 # "<"
+TOKEN_GT =           31 # ">"
+TOKEN_LSHIFT =       32 # "<<"
+TOKEN_RSHIFT =       33 # ">>"
+TOKEN_NEQ =          34 # !=
+TOKEN_LTE =          35 # <=
+TOKEN_GTE =          36 # >=
+TOKEN_BREAK =        37 # break
+TOKEN_CONTINUE =     38 # continue
